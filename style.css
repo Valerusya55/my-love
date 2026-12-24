@@ -623,3 +623,38 @@ h1 {
     transition-duration: .01ms !important;
   }
 }
+/* ---------- Modal password ---------- */
+
+.modal-password {
+  margin-top: 22px;
+  padding: 16px 18px;
+  border: 1px dashed rgba(135, 57, 78, .55);
+  background: rgba(255, 255, 255, .28);
+}
+
+.modal-password[hidden] {
+  display: none;
+}
+
+.modal-password-label {
+  font-size: .62rem;
+  letter-spacing: .22em;
+  text-transform: uppercase;
+  color: #986a4c;
+  margin-bottom: 8px;
+}
+
+.modal-password-value {
+  font-family: var(--display);
+  font-size: 1.8rem;
+  font-weight: 600;
+  letter-spacing: .12em;
+  color: #712b40;
+}
+
+.modal-password-hint {
+  margin-top: 8px;
+  font-size: .72rem;
+  line-height: 1.5;
+  color: #7c5a5f;
+}
