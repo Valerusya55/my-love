@@ -234,6 +234,7 @@ window.CALENDAR = {
 
   function updateCountdown() {
     const count = getUnlockedCount();
+    const now = new Date();
 
     let message = "";
 
@@ -288,6 +289,7 @@ window.CALENDAR = {
     const link = $("modalLink");
     const passwordBox = $("modalPassword");
     const passwordValue = $("modalPasswordValue");
+    const passwordStatus = $("modalPasswordStatus");
 
     image.hidden = true;
     image.removeAttribute("src");
@@ -296,6 +298,10 @@ window.CALENDAR = {
     if (passwordBox) {
       passwordBox.hidden = !item.password;
       if (passwordValue) passwordValue.textContent = item.password || "";
+      if (passwordStatus) {
+        passwordStatus.hidden = true;
+        passwordStatus.textContent = "";
+      }
     }
 
     link.hidden = !item.link;
